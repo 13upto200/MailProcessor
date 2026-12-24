@@ -115,9 +115,7 @@ def test_security_policy_and_invariants():
     assert "0.1.x" in security_content
 
     # Official contacts & advisories
-    assert "security@ellmos.ai" in security_content
-    assert "support@lukasgeiger.com" in security_content
-    assert "lukas@open-bricks.org" in security_content
+    assert "kontakt@lukas-geiger-ai.de" in security_content
     assert "https://github.com/doc-bricks/MailProcessor/security/advisories/new" in security_content
     assert "48" in security_content
 

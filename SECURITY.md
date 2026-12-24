@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Unterstützte Versionen
@@ -20,9 +24,7 @@ melden Sie diese bitte verantwortungsvoll:
 2. **GitHub Private Vulnerability Reporting verwenden:**
    [Security Advisories](https://github.com/doc-bricks/MailProcessor/security/advisories/new)
 3. Alternativ per E-Mail an das Sicherheitsteam:
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 ### Laufzeitverhalten und Datenumfang
 
@@ -67,9 +69,7 @@ If you discover a security vulnerability or concern in MailProcessor, please rep
 2. **Use GitHub Private Vulnerability Reporting:**
    [Security Advisories](https://github.com/doc-bricks/MailProcessor/security/advisories/new)
 3. Or email our security contacts directly:
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 ### Runtime Behavior and Data Scope
 
